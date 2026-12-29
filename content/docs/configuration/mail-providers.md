@@ -30,6 +30,14 @@ In most cases, the username is your **full email address**.
 **Microsoft 365, Outlook.com, and Hotmail** only accept OAuth sign-in for IMAP and SMTP. Password-based access no longer works, so these accounts can't be connected yet. Proton Mail is only reachable over IMAP through the locally installed Proton Mail Bridge.
 ::
 
+## Free Custom Domain Email
+
+For a mailbox hosted by [Free Custom Domain Email](https://freecustomdomain.email/), use the full mailbox address as the username on both servers. Generate a mailbox app password under **Mail apps** and enter it in Delivr.
+
+| IMAP server | SMTP server |
+| --- | --- |
+| `mail.freecustomdomain.email:993` (SSL/TLS) | `mail.freecustomdomain.email:465` (SSL/TLS) |
+
 ## Self-hosted mail servers
 
 Delivr is a great fit for your own mail server. Typical settings:
